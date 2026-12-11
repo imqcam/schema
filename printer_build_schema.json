@@ -294,7 +294,9 @@
             "MC",
             "RBF",
             "C",
-            "SQP"
+            "SQP",
+            "SLT",
+            "MLT"
           ],
           "options": {
             "grid_columns": 6,
@@ -308,7 +310,9 @@
               "MC (Microstructure cubes)",
               "RBF (Rotating beam fatigue)",
               "C (Composition)",
-              "SQP (Square Prisms)"
+              "SQP (Square Prisms)",
+              "SLT (Single Line Trace)",
+              "MLT (Multi Line Trace)"
             ]
           },
           "propertyOrder": 0,
@@ -488,6 +492,7 @@
       "type": "string",
       "enum": [
         "EOS M290 at CMU",
+        "EOS M290 #1 at APL",
         "Renishaw 500Q"
       ],
       "propertyOrder": 2
